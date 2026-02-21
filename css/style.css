@@ -142,13 +142,13 @@ ul li a:hover{
     font-size: 18px;
     border-radius: 10px;
     cursor: pointer;
-    transition: ,4s ease;
+    transition:.4s ease;
 }
 
 .content .cn a {
     text-decoration: none;
     color: black;
-    transition: ,3s ease;
+    transition: .3s ease;
 }
 
 .cn:hover {
